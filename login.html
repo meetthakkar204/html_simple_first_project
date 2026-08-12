@@ -3,40 +3,102 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>welcome to login page </title>
+    <title>ShopEase - Login</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div>
-        <form action="" method="post">
-            <label for="uname">User Name <sup style="color: red;">*</sup></label>
-            <input type="text" id="uname" name="User_Name" required minlength="5" maxlength="8" value="abc" readonly>
-            <br><br>
-            <input type="range" name="" id="" min="10" max="100" value="20">
-            <br><br>
-            <label for="paw">Password <sup style="color: red;">*</sup></label>
-            <input type="password" name="" id="paw" required pattern="[A-Z,a-z]{6,12}">
-            <br><br>
-            <button type="submit">Login</button>
-            <button type="reset">Cancel</button>
-        </form>
-        <p>Dont have account to <a href="./ragister.html">click</a> hear to ragister</p>
-        <!-- 
-        types of input tag
-        1 text - un, first name
-        2 password - pwd, cvv
-        3 email - email id 
-        4 tel - mob , addhar , card
-        5 number - age 
-        6 date - dob
-        7 time - time
-        8 file - pdf , photo
-        9 radio
-        10 cheakbox
-        11 search
-        12 url
-        13 color
-        -->
-    </div>
+    <header>
+        <nav>
+            <div class="logo">
+                <a href="index.html">
+                    <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=100&h=100&fit=crop" alt="ShopEase Logo">
+                    ShopEase
+                </a>
+            </div>
+            <div class="nav-links">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="nav-actions">
+                <div class="search-bar">
+                    <input type="text" placeholder="Search products...">
+                    <button>Search</button>
+                </div>
+                <div class="cart">
+                    <a href="cart.html">Cart (3)</a>
+                </div>
+                <div class="user">
+                    <a href="login.html">Login</a>
+                </div>
+                <div class="signup">
+                    <a href="ragister.html">Signup</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="form-page">
+            <div class="form-container">
+                <h2>Login to ShopEase</h2>
+                <form action="index.html" method="post">
+                    <div class="form-group">
+                        <label for="uname">User Name <span class="required">*</span></label>
+                        <input type="text" id="uname" name="User_Name" required minlength="5" maxlength="20" placeholder="Enter your username">
+                    </div>
+                    <div class="form-group">
+                        <label for="paw">Password <span class="required">*</span></label>
+                        <input type="password" id="paw" name="password" required minlength="6" maxlength="12" placeholder="Enter your password">
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <label>
+                            <input type="checkbox" name="remember"> Remember me
+                        </label>
+                    </div>
+                    <div class="form-buttons">
+                        <button type="submit" class="btn">Login</button>
+                        <button type="reset" class="btn btn-secondary">Cancel</button>
+                    </div>
+                </form>
+                <p class="form-footer">
+                    Don't have an account? <a href="ragister.html">Register here</a>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>ShopEase</h3>
+                <p>Your one-stop destination for quality products at great prices.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <a href="index.html">Home</a>
+                <a href="products.html">Products</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="footer-section">
+                <h3>Account</h3>
+                <a href="login.html">Login</a>
+                <a href="ragister.html">Register</a>
+                <a href="cart.html">My Cart</a>
+            </div>
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <p>Email: support@shopease.com</p>
+                <p>Phone: +91 98765 43210</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 ShopEase. All rights reserved.</p>
+        </div>
+    </footer>
 </body>
 </html>
