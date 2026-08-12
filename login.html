@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>welcome to login page </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div>
+        <form action="" method="post">
+            <label for="uname">User Name <sup style="color: red;">*</sup></label>
+            <input type="text" id="uname" name="User_Name" required minlength="5" maxlength="8" value="abc" readonly>
+            <br><br>
+            <input type="range" name="" id="" min="10" max="100" value="20">
+            <br><br>
+            <label for="paw">Password <sup style="color: red;">*</sup></label>
+            <input type="password" name="" id="paw" required pattern="[A-Z,a-z]{6,12}">
+            <br><br>
+            <button type="submit">Login</button>
+            <button type="reset">Cancel</button>
+        </form>
+        <p>Dont have account to <a href="./ragister.html">click</a> hear to ragister</p>
+        <!-- 
+        types of input tag
+        1 text - un, first name
+        2 password - pwd, cvv
+        3 email - email id 
+        4 tel - mob , addhar , card
+        5 number - age 
+        6 date - dob
+        7 time - time
+        8 file - pdf , photo
+        9 radio
+        10 cheakbox
+        11 search
+        12 url
+        13 color
+        -->
+    </div>
+</body>
+</html>
